@@ -125,10 +125,7 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 
 <br><br>
 
-<a href="https://stripe.com/">
-  <img title="Stripe" alt="Stripe" width="44px"
-  src="https://cdn.simpleicons.org/stripe/635BFF">
-</a>
+<a href="https://stripe.com/"><img title="Stripe" alt="Stripe" width="44px" src="https://cdn.simpleicons.org/stripe/635BFF"></a>   
 <a href="https://www.postman.com/"><img title="Postman" alt="Postman" width="44px" src="https://skillicons.dev/icons?i=postman"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.npmjs.com/"><img title="npm" alt="npm" width="44px" src="https://skillicons.dev/icons?i=npm"></a>
 
