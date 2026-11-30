@@ -104,8 +104,9 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <a href="https://tailwindcss.com/"><img title="Tailwind CSS" alt="Tailwind CSS" width="44px" src="https://skillicons.dev/icons?i=tailwind"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://daisyui.com/"><img title="DaisyUI" alt="DaisyUI" width="44px" src="https://cdn.simpleicons.org/daisyui/5A0EF8"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://ui.shadcn.com/">
+ <a href="https://ui.shadcn.com/">
   <img title="shadcn/ui" alt="shadcn/ui" width="44px"
-  src="https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/www/public/favicon.ico">
+  src="https://cdn.simpleicons.org/shadcnui">
 </a>
 <a href="https://www.heroui.com/"><img title="HeroUI" alt="HeroUI" width="44px" src="https://cdn.simpleicons.org/heroui/FFFFFF"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://react.dev/reference/react/useContext"><img title="Context API" alt="Context API" width="44px" src="https://cdn.simpleicons.org/react/61DAFB"></a>
