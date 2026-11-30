@@ -101,17 +101,14 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 
 <a href="https://react.dev/"><img title="React" alt="React" width="44px" src="https://skillicons.dev/icons?i=react"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://nextjs.org/"><img title="Next.js" alt="Next.js" width="44px" src="https://skillicons.dev/icons?i=nextjs&theme=dark"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://nodejs.org/"><img title="Node.js" alt="Node.js" width="44px" src="https://skillicons.dev/icons?i=nodejs"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://expressjs.com/"><img title="Express.js" alt="Express.js" width="44px" src="https://skillicons.dev/icons?i=express&theme=dark"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://tailwindcss.com/"><img title="Tailwind CSS" alt="Tailwind CSS" width="44px" src="https://skillicons.dev/icons?i=tailwind"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://daisyui.com/"><img title="DaisyUI" alt="DaisyUI" width="44px" src="https://cdn.simpleicons.org/daisyui/5A0EF8"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://react.dev/reference/react/useContext">
-  <img title="Context API" alt="Context API" width="44"
-  src="https://cdn.simpleicons.org/react/61DAFB">
-</a>&nbsp;&nbsp;&nbsp;
+<a href="https://ui.shadcn.com/"><img title="shadcn/ui" alt="shadcn/ui" width="44px" src="https://skillicons.dev/icons?i=shadcnui"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.heroui.com/"><img title="HeroUI" alt="HeroUI" width="44px" src="https://cdn.simpleicons.org/heroui/FFFFFF"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.framer.com/motion/"><img title="Framer Motion" alt="Framer Motion" width="44px" src="https://cdn.simpleicons.org/framer/0055FF"></a>
 
-<a href="https://www.heroui.com/">
-  <img title="HeroUI" alt="HeroUI" width="44"
-  src="https://cdn.simpleicons.org/heroui/FFFFFF">
-</a>
 <br><br><br>
 
 **Database & Authentication**
@@ -119,10 +116,17 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <br><br>
 
 <a href="https://www.mongodb.com/"><img title="MongoDB" alt="MongoDB" width="44px" src="https://skillicons.dev/icons?i=mongodb"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.better-auth.com/">
-  <img title="Better Auth" alt="Better Auth" width="44"
-  src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/shield-check.svg">
-</a>
+<a href="https://www.better-auth.com/"><img title="Better Auth" alt="Better Auth" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/shield-check.svg"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/panva/jose"><img title="jose (JWT)" alt="jose JWT" width="44px" src="https://cdn.simpleicons.org/jsonwebtokens/000000"></a>
+
+<br><br><br>
+
+**Payments & Integrations**
+
+<br><br>
+
+<a href="https://stripe.com/"><img title="Stripe" alt="Stripe" width="44px" src="https://cdn.simpleicons.org/stripe/635BFF"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://imgbb.com/"><img title="ImgBB" alt="ImgBB" width="44px" src="https://cdn.simpleicons.org/imgbb/1E90FF"></a>
 
 <br><br><br>
 
@@ -145,40 +149,14 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 
 <br><br>
 
-<a href="https://www.figma.com/">
-  <img title="Figma" alt="Figma" width="44"
-  src="https://cdn.simpleicons.org/figma/F24E1E">
-</a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.figma.com/"><img title="Figma" alt="Figma" width="44px" src="https://cdn.simpleicons.org/figma/F24E1E"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.canva.com/"><img title="Canva" alt="Canva" width="44px" src="https://img.icons8.com/color/48/canva.png"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://penpot.app/"><img title="Penpot" alt="Penpot" width="44px" src="https://cdn.simpleicons.org/penpot/FFFFFF"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://dribbble.com/"><img title="Dribbble" alt="Dribbble" width="44px" src="https://cdn.simpleicons.org/dribbble/EA4C89"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://themeforest.net/"><img title="Envato Market" alt="Envato Market" width="44px" src="https://cdn.simpleicons.org/envato/81B71A"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://colorhunt.co/"><img title="Color Hunt" alt="Color Hunt" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/palette.svg"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://heroicons.com/"><img title="Heroicons" alt="Heroicons" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/code.svg"></a>
 
-<a href="https://www.canva.com/">
-  <img title="Canva" alt="Canva" width="44px"
-  src="https://img.icons8.com/color/48/canva.png">
-</a>&nbsp;&nbsp;&nbsp;
-
-<a href="https://penpot.app/">
-  <img title="Penpot" alt="Penpot" width="44"
-  src="https://cdn.simpleicons.org/penpot/FFFFFF">
-</a>&nbsp;&nbsp;&nbsp;
-
-<a href="https://dribbble.com/">
-  <img title="Dribbble" alt="Dribbble" width="44"
-  src="https://cdn.simpleicons.org/dribbble/EA4C89">
-</a>&nbsp;&nbsp;&nbsp;
-
-<a href="https://themeforest.net/">
-  <img title="Envato Market" alt="Envato Market" width="44"
-  src="https://cdn.simpleicons.org/envato/81B71A">
-</a>&nbsp;&nbsp;&nbsp;
-
-<a href="https://colorhunt.co/">
-  <img title="Color Hunt" alt="Color Hunt" width="44"
-  src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/palette.svg">
-</a>&nbsp;&nbsp;&nbsp;
-
-<a href="https://heroicons.com/">
-  <img title="Heroicons" alt="Heroicons" width="44"
-  src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/code.svg">
-</a>
 </div>
 
 <br>
