@@ -71,7 +71,8 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 </a>
 &nbsp;&nbsp;
 <a href="https://portfolio-tahera-akter.vercel.app/" target="_blank">
-  <img title="Portfolio" alt="Portfolio" width="40px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg">
+  <img title="Portfolio" alt="Portfolio" width="40px"
+  src="https://img.icons8.com/fluency/48/domain.png">
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/TaheraScript/TaheraScript/raw/main/Tahera_Akter_Resume_Full_Stack_Developer.pdf" target="_blank">
