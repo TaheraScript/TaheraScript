@@ -22,21 +22,29 @@
 
 ## 💫 About Me
 
-I'm an aspiring full-stack developer passionate about building modern, clean web experiences. I'm learning, building projects, and growing my skills step by step, with the goal of becoming a professional full-stack developer.
+I'm a Junior Full Stack Developer passionate about building modern, user-friendly web applications. I enjoy turning ideas into functional projects, learning new technologies, and continuously improving my development skills.
 
-- 🔭 Building modern web projects with **React** and **Next.js**
-- 🌱 Currently learning full-stack development
-- 💻 Exploring **TypeScript**, Next.js and backend technologies
-- 💬 Ask me about JavaScript, React and Next.js
-- 🌍 Future goal: remote development and open-source collaboration
+🔭 Building full-stack applications with React, Next.js, and Node.js
+
+🌱 Exploring backend development, authentication, and database management
+
+💻 Working with TypeScript, MongoDB, Express.js, and modern web technologies
+
+💬 Ask me about JavaScript, React, Next.js, and TypeScript
+
+🌍 Interested in remote opportunities, real-world experience, and open-source collaboration
 
 <br>
 
-## 🚀 Currently
+🚀 Currently
 
-- 🔭 I'm exploring **Next.js** now
-- 🤝 I'm open to collaborating on frontend and full-stack projects
+🔭 Improving my full-stack development skills through practical projects
 
+🤝 Open to collaborating on frontend and full-stack projects
+
+🎯 Looking for opportunities to gain real-world development experience
+
+<br>
 ## 💻 My Projects
 
 - 🌐 [Web Dev Portfolio](https://taherascript.github.io/WebDebPortfolio-HtmlCss/) — built with **HTML & CSS**
