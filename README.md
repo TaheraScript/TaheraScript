@@ -106,7 +106,7 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <a href="https://ui.shadcn.com/">
  <a href="https://ui.shadcn.com/">
   <img title="shadcn/ui" alt="shadcn/ui" width="44px"
-  src="https://cdn.simpleicons.org/shadcnui">
+  src="https://cdn.simpleicons.org/shadcnui/FFFFFF">
 </a>
 <a href="https://www.heroui.com/"><img title="HeroUI" alt="HeroUI" width="44px" src="https://cdn.simpleicons.org/heroui/FFFFFF"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://react.dev/reference/react/useContext"><img title="Context API" alt="Context API" width="44px" src="https://cdn.simpleicons.org/react/61DAFB"></a>
