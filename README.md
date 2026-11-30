@@ -56,13 +56,6 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 - 🖥️ [DevConf](https://taherascript.github.io/DEVCONF-HtmlCss/) — built with **HTML & CSS**
 - 🌐 [Web Dev Portfolio](https://taherascript.github.io/WebDebPortfolio-HtmlCss/) — built with **HTML & CSS**
 
-
-
-
-
-
-- 🛒 [BazarDor](https://bazar-mart-next-js.vercel.app/) — built with **Next.js, TypeScript & MongoDB**
-
 <br>
 
 
