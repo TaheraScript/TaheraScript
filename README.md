@@ -60,7 +60,7 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <br>
 
 
-## 🤝 Let's Connect 
+## 🤝 Let's Connect
 
 <a href="https://www.linkedin.com/in/taherascript/" target="_blank">
   <img title="LinkedIn" alt="LinkedIn" width="40px" src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-128.png">
@@ -69,8 +69,14 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <a href="mailto:taherascript@gmail.com">
   <img title="Email" alt="Email" width="40px" src="https://cdn.simpleicons.org/gmail/EA4335">
 </a>
-
-<br><br>
+&nbsp;&nbsp;
+<a href="https://portfolio-tahera-akter.vercel.app/" target="_blank">
+  <img title="Portfolio" alt="Portfolio" width="40px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg">
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/TaheraScript/TaheraScript/raw/main/Tahera_Akter_Resume_Full_Stack_Developer.pdf" target="_blank">
+  <img title="Resume" alt="Resume" width="40px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-text.svg">
+</a>
 
 
 ## 🧰 Tech Stack
