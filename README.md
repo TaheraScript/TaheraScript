@@ -25,9 +25,13 @@
 I'm a Junior Full Stack Developer passionate about building modern, user-friendly web applications. I enjoy turning ideas into functional projects, learning new technologies, and continuously improving my development skills.
 
 🔭 Building full-stack applications with React, Next.js, and Node.js
+
 🌱 Exploring backend development, authentication, and database management
+
 💻 Working with TypeScript, MongoDB, Express.js, and modern web technologies
+
 💬 Ask me about JavaScript, React, Next.js, and TypeScript
+
 🌍 Interested in remote opportunities, real-world experience, and open-source collaboration
 
 <br>
@@ -35,7 +39,9 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 🚀 Currently
 
 🔭 Improving my full-stack development skills through practical projects
+
 🤝 Open to collaborating on frontend and full-stack projects
+
 🎯 Looking for opportunities to gain real-world development experience
 
 <br>
