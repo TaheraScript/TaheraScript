@@ -95,29 +95,29 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 
 <br><br><br>
 
-**Libraries & Frameworks**
+**Frontend Libraries & Frameworks**
 
 <br><br>
 
 <a href="https://react.dev/"><img title="React" alt="React" width="44px" src="https://skillicons.dev/icons?i=react"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://nextjs.org/"><img title="Next.js" alt="Next.js" width="44px" src="https://skillicons.dev/icons?i=nextjs&theme=dark"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://nodejs.org/"><img title="Node.js" alt="Node.js" width="44px" src="https://skillicons.dev/icons?i=nodejs"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://expressjs.com/"><img title="Express.js" alt="Express.js" width="44px" src="https://skillicons.dev/icons?i=express&theme=dark"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://tailwindcss.com/"><img title="Tailwind CSS" alt="Tailwind CSS" width="44px" src="https://skillicons.dev/icons?i=tailwind"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://daisyui.com/"><img title="DaisyUI" alt="DaisyUI" width="44px" src="https://cdn.simpleicons.org/daisyui/5A0EF8"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://ui.shadcn.com/"><img title="shadcn/ui" alt="shadcn/ui" width="44px" src="https://skillicons.dev/icons?i=shadcnui"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.heroui.com/"><img title="HeroUI" alt="HeroUI" width="44px" src="https://cdn.simpleicons.org/heroui/FFFFFF"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.framer.com/motion/"><img title="Framer Motion" alt="Framer Motion" width="44px" src="https://cdn.simpleicons.org/framer/0055FF"></a>
+<a href="https://react.dev/reference/react/useContext"><img title="Context API" alt="Context API" width="44px" src="https://cdn.simpleicons.org/react/61DAFB"></a>
 
 <br><br><br>
 
-**Database & Authentication**
+**Backend & Database**
 
 <br><br>
 
+<a href="https://nodejs.org/"><img title="Node.js" alt="Node.js" width="44px" src="https://skillicons.dev/icons?i=nodejs"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://expressjs.com/"><img title="Express.js" alt="Express.js" width="44px" src="https://skillicons.dev/icons?i=express&theme=dark"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.mongodb.com/"><img title="MongoDB" alt="MongoDB" width="44px" src="https://skillicons.dev/icons?i=mongodb"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.better-auth.com/"><img title="Better Auth" alt="Better Auth" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/shield-check.svg"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/panva/jose"><img title="jose (JWT)" alt="jose JWT" width="44px" src="https://cdn.simpleicons.org/jsonwebtokens/000000"></a>
+<a href="https://github.com/panva/jose"><img title="jose (JWT)" alt="jose" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/key-round.svg"></a>
 
 <br><br><br>
 
@@ -125,8 +125,9 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 
 <br><br>
 
-<a href="https://stripe.com/"><img title="Stripe" alt="Stripe" width="44px" src="https://cdn.simpleicons.org/stripe/635BFF"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://imgbb.com/"><img title="ImgBB" alt="ImgBB" width="44px" src="https://cdn.simpleicons.org/imgbb/1E90FF"></a>
+<a href="https://stripe.com/"><img title="Stripe" alt="Stripe" width="44px" src="https://skillicons.dev/icons?i=stripe"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.postman.com/"><img title="Postman" alt="Postman" width="44px" src="https://skillicons.dev/icons?i=postman"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.npmjs.com/"><img title="npm" alt="npm" width="44px" src="https://skillicons.dev/icons?i=npm"></a>
 
 <br><br><br>
 
@@ -139,9 +140,21 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <a href="https://vite.dev/"><img title="Vite" alt="Vite" width="44px" src="https://skillicons.dev/icons?i=vite"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://vercel.com/"><img title="Vercel" alt="Vercel" width="44px" src="https://skillicons.dev/icons?i=vercel&theme=dark"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.netlify.com/"><img title="Netlify" alt="Netlify" width="44px" src="https://skillicons.dev/icons?i=netlify"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.postman.com/"><img title="Postman" alt="Postman" width="44px" src="https://skillicons.dev/icons?i=postman"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://eslint.org/"><img title="ESLint" alt="ESLint" width="44px" src="https://cdn.simpleicons.org/eslint/8080F2"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://prettier.io/"><img title="Prettier" alt="Prettier" width="44px" src="https://cdn.simpleicons.org/prettier/F7B93E"></a>
+<a href="https://prettier.io/"><img title="Prettier" alt="Prettier" width="44px" src="https://cdn.simpleicons.org/prettier/F7B93E"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.npmjs.com/"><img title="npm" alt="npm" width="44px" src="https://skillicons.dev/icons?i=npm"></a>
+
+<br><br><br>
+
+**UI & Notifications**
+
+<br><br>
+
+<a href="https://lucide.dev/"><img title="Lucide" alt="Lucide" width="44px" src="https://cdn.simpleicons.org/lucide/F5F5F5"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://react-icons.github.io/react-icons/"><img title="React Icons" alt="React Icons" width="44px" src="https://cdn.simpleicons.org/react/61DAFB"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://sonner.emilkowal.ski/"><img title="Sonner" alt="Sonner" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/bell.svg"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://react-hot-toast.com/"><img title="React Hot Toast" alt="React Hot Toast" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/message-circle.svg"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.framer.com/motion/"><img title="Framer Motion" alt="Framer Motion" width="44px" src="https://cdn.simpleicons.org/framer/0055FF"></a>
 
 <br><br><br>
 
@@ -158,7 +171,6 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <a href="https://heroicons.com/"><img title="Heroicons" alt="Heroicons" width="44px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/code.svg"></a>
 
 </div>
-
 <br>
  
 ## 📊 GitHub Stats
