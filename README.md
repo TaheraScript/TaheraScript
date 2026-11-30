@@ -45,6 +45,7 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 🎯 Looking for opportunities to gain real-world development experience
 
 <br>
+
 ## 💻 My Projects
 
 - 🍕 [PizzaHub](https://pizzahub-client-rust.vercel.app/) — built with **Next.js, TypeScript, Express.js, MongoDB & Stripe**
