@@ -47,11 +47,21 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <br>
 ## 💻 My Projects
 
-- 🌐 [Web Dev Portfolio](https://taherascript.github.io/WebDebPortfolio-HtmlCss/) — built with **HTML & CSS**
-- 🖥️ [DevConf](https://taherascript.github.io/DEVCONF-HtmlCss/) — built with **HTML & CSS**
-- 📚 [DevStack-React](https://devstack-reactproject.netlify.app/) — built with **React**
-- 📖 [BookVibe](https://book-vibe-project-theta.vercel.app/) — built with **Next.js**
+- 🍕 [PizzaHub](https://pizzahub-client-rust.vercel.app/) — built with **Next.js, TypeScript, Express.js, MongoDB & Stripe**
+- 🌱 [Change Together](https://change-together.vercel.app/) — built with **Next.js, TypeScript, Express.js & MongoDB**
+- 🛒 [BazarDor](https://bazar-mart-next-js.vercel.app/) — built with **Next.js, TypeScript & MongoDB**
 - 🏋️ [Fitlog: Workout Library](https://assignment-6-fitlog-eight.vercel.app/) — built with **Next.js**
+- 📖 [BookVibe](https://book-vibe-project-theta.vercel.app/) — built with **Next.js**
+- 📚 [DevStack-React](https://devstack-reactproject.netlify.app/) — built with **React**
+- 🖥️ [DevConf](https://taherascript.github.io/DEVCONF-HtmlCss/) — built with **HTML & CSS**
+- 🌐 [Web Dev Portfolio](https://taherascript.github.io/WebDebPortfolio-HtmlCss/) — built with **HTML & CSS**
+
+
+
+
+
+
+- 🛒 [BazarDor](https://bazar-mart-next-js.vercel.app/) — built with **Next.js, TypeScript & MongoDB**
 
 <br>
 
