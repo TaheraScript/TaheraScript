@@ -77,7 +77,7 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 <a href="https://github.com/TaheraScript/TaheraScript/raw/main/Tahera_Akter_Resume_Full_Stack_Developer.pdf" target="_blank">
   <img title="Resume" alt="Resume" width="40px" src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-text.svg">
 </a>
-
+<br>
 
 ## 🧰 Tech Stack
 
