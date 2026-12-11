@@ -24,6 +24,8 @@
 
 I'm a Junior Full Stack Developer passionate about building modern, user-friendly web applications. I enjoy turning ideas into functional projects, learning new technologies, and continuously improving my development skills.
 
+💼 Currently working as a **Web Development Intern at Synent Technologies**, gaining hands-on experience in web development and working on practical development tasks.
+
 🔭 Building full-stack applications with React, Next.js, and Node.js
 
 🌱 Exploring backend development, authentication, and database management
@@ -36,14 +38,13 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
 
 <br>
 
-🚀 Currently
+🚀 **Currently**
 
-🔭 Improving my full-stack development skills through practical projects
+🔭 Improving my full-stack development skills through practical projects and professional experience
 
 🤝 Open to collaborating on frontend and full-stack projects
 
-🎯 Looking for opportunities to gain real-world development experience
-
+🎯 Looking for opportunities to contribute to real-world software projects and grow as a developer
 <br>
 
 ## 💻 My Projects
