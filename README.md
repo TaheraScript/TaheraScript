@@ -76,9 +76,9 @@ I'm a Junior Full Stack Developer passionate about building modern, user-friendl
   src="https://img.icons8.com/fluency/48/domain.png">
 </a>
 &nbsp;&nbsp;
-<a href="YOUR_RESUME_URL" target="_blank">
+<a href="./Tahera_Akter_Resume_Full_Stack_Developer.pdf" target="_blank">
   <img title="Resume" alt="Resume" width="40px"
-  src="https://img.icons8.com/fluency/48/resume.png">
+       src="https://img.icons8.com/fluency/48/resume.png">
 </a>
 
 
